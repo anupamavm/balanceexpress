@@ -1,0 +1,20 @@
+{
+	"name": "balanceexpress",
+	"version": "1.0.0",
+	"description": "A load-balanced Express app using NGINX and Docker",
+	"main": "app.js",
+	"type": "commonjs",
+	"scripts": {
+		"start": "node app.js",
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/anupamavm/balanceexpress.git"
+	},
+	"author": "",
+	"license": "ISC",
+	"dependencies": {
+		"express": "^4.19.2"
+	}
+}
